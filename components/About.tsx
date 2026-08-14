@@ -46,23 +46,23 @@ export default function About({ setActiveSection }: AboutProps) {
         {/* Left Column: Information & Actions */}
         <div className="flex-1 space-y-6">
           <h1 className="text-3xl sm:text-5xl font-black text-white tracking-tight leading-tight">
-            Rifqi Muhammad <br />
-            <span className="text-gray-400">Aliya</span>
+            Pasindu Gimhan <br />
+            <span className="text-gray-400">Umayanga</span>
           </h1>
 
           <p className="text-gray-400 text-sm sm:text-base leading-relaxed">
-            Fresh Graduate SMK Rekayasa Perangkat Lunak with passion in frontend development and UI modern. Focused on creating clean, responsive websites with visual clarity to deliver optimal digital experiences.
+            Information Technology undergraduate with a strong foundation in full-stack MERN development. Experienced in developing web and mobile applications using modern frontend and backend technologies, RESTful APIs, database systems, authentication, and responsive user interfaces. Seeking a Software Engineering Internship to apply technical knowledge, gain industry experience, and contribute to real-world software solutions.
           </p>
 
           {/* Quote Badge */}
           <div className="p-4 rounded-xl bg-white/5 border border-white/10 text-xs italic text-gray-300">
-            &ldquo;Turning ideas into clean, modern, and meaningful digital experiences.&rdquo;
+            &ldquo;Passionate about building scalable full-stack applications and creating seamless user experiences.&rdquo;
           </div>
 
           {/* Buttons */}
           <div className="flex flex-wrap items-center gap-4 pt-2">
             <a
-              href="/cv.pdf"
+              href="/pasindu-cv.pdf"
               download
               className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-white text-black font-semibold text-sm hover:bg-gray-200 transition-colors shadow-lg"
             >
@@ -83,10 +83,12 @@ export default function About({ setActiveSection }: AboutProps) {
         </div>
 
         {/* Right Column: Profile Image Preview Frame */}
-        <div className="relative w-64 h-64 sm:w-72 sm:h-72 rounded-full overflow-hidden border-2 border-white/10 bg-black/40 flex items-center justify-center shadow-2xl">
-          <div className="w-full h-full bg-gradient-to-tr from-neutral-900 to-neutral-800 flex items-center justify-center text-gray-500">
-            <span className="text-xs font-mono">[ Avatar Image ]</span>
-          </div>
+        <div className="relative w-64 h-64 sm:w-72 sm:h-72 rounded-full overflow-hidden border-2 border-white/10 bg-black/40 flex items-center justify-center shadow-2xl group">
+          <img
+            src="https://github.com/PASINDU311.png"
+            alt="Pasindu Gimhan Umayanga"
+            className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-300"
+          />
         </div>
       </div>
 

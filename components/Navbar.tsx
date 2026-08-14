@@ -16,7 +16,7 @@ export default function Navbar({ activeSection, setActiveSection }: NavbarProps)
       <nav className="glass-card flex items-center justify-between w-full max-w-5xl px-6 py-3 rounded-full border border-white/10 bg-black/40 backdrop-blur-md">
         {/* Logo */}
         <div className="text-lg font-bold tracking-wider text-white">
-          rifqi<span className="text-gray-500">.dev</span>
+          <span className="text-gray-500"></span>
         </div>
 
         {/* Nav Links */}

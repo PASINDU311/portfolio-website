@@ -4,7 +4,13 @@ import React, { useState, useEffect } from "react";
 import { motion } from "framer-motion";
 
 export default function Hero() {
-  const titles = ["Junior Programmer", "Fresh Graduate", "Happy coding"];
+  const titles = [
+    "Full-Stack Developer",
+    "Java & Spring Boot Specialist",
+    "Fresh Graduate",
+    "MERN & Java Stack Developer",
+    "Building Scalable Apps",
+  ];
   const [currentTitleIndex, setCurrentTitleIndex] = useState(0);
 
   useEffect(() => {
@@ -13,6 +19,22 @@ export default function Hero() {
     }, 2500);
     return () => clearInterval(interval);
   }, [titles.length]);
+
+  // Updated Tech Stacks with Java & Spring Boot
+  const techCategories = [
+    {
+      name: "Frontend",
+      skills: ["TypeScript", "React.js", "Next.js", "Tailwind CSS", "HTML", "CSS", "JavaScript"],
+    },
+    {
+      name: "Backend & Databases",
+      skills: ["Java", "Spring Boot", "Node.js", "Express.js", "REST APIs", "MongoDB", "MySQL", "PostgreSQL"],
+    },
+    {
+      name: "Full Stack & Concepts",
+      skills: ["MERN Stack", "Spring MVC", "Microservices", "OOP", "Authentication", "CRUD Apps", "Database Management"],
+    },
+  ];
 
   return (
     <section className="relative z-10 w-full max-w-5xl mx-auto min-h-[80vh] flex flex-col md:flex-row items-center justify-between px-6 py-12 gap-10">
@@ -27,7 +49,7 @@ export default function Hero() {
         {/* Main Heading */}
         <div className="space-y-1">
           <h1 className="text-4xl sm:text-6xl font-black tracking-tight text-white leading-none">
-            Frontend
+            Full-Stack
           </h1>
           <h1 className="text-4xl sm:text-6xl font-black tracking-tight text-white/90 leading-none">
             Developer
@@ -48,27 +70,36 @@ export default function Hero() {
           </motion.span>
         </div>
 
-        {/* Short Bio (Indonesian/English Description from Video style) */}
-        <p className="text-gray-400 max-w-md text-sm leading-relaxed">
-          Creating modern web apps with clean, responsive, and elegant UI designs. Turning complex code into engaging user experiences.
+        {/* Bio Description */}
+        <p className="text-gray-400 max-w-lg text-sm leading-relaxed">
+          Building modern, responsive, and user-focused web applications from frontend interfaces to scalable backend systems using Node.js and Java Spring Boot. I enjoy transforming ideas into clean, functional, and engaging digital experiences while continuously learning new technologies.
         </p>
 
-        {/* Tech Stack Badges */}
-        <div className="flex flex-wrap gap-2 pt-2">
-          {["TypeScript", "React.js", "Tailwind"].map((tech) => (
-            <span
-              key={tech}
-              className="px-3 py-1 text-xs font-mono text-gray-300 rounded-md bg-white/5 border border-white/10"
-            >
-              {tech}
-            </span>
+        {/* Categorized Tech Stack Badges */}
+        <div className="space-y-3 pt-2">
+          {techCategories.map((cat) => (
+            <div key={cat.name} className="space-y-1">
+              <span className="text-[10px] font-mono uppercase tracking-wider text-gray-500">
+                {cat.name}
+              </span>
+              <div className="flex flex-wrap gap-1.5">
+                {cat.skills.map((tech) => (
+                  <span
+                    key={tech}
+                    className="px-2.5 py-0.5 text-xs font-mono text-gray-300 rounded-md bg-white/5 border border-white/10"
+                  >
+                    {tech}
+                  </span>
+                ))}
+              </div>
+            </div>
           ))}
         </div>
 
         {/* Footer Subtext */}
-        <div className="pt-4 text-xs text-gray-500 space-y-1">
-          <p>✦ explore my work below</p>
-          <p>✦ open to full-time & freelance opportunities</p>
+        <div className="pt-4 text-xs text-gray-500 space-y-1 font-mono">
+          <p>✦ Explore my work below</p>
+          <p>✦ Open to full-time &amp; freelance opportunities</p>
         </div>
       </div>
 
@@ -90,21 +121,23 @@ export default function Hero() {
 
           {/* ID Card Header */}
           <div className="w-full flex justify-between items-center text-[10px] font-mono text-gray-400 border-b border-white/10 pb-2">
-            <span>SD CARD</span>
+            <span>FULLSTACK CARD</span>
             <span>01</span>
           </div>
 
           {/* ID Card Image Frame */}
-          <div className="relative w-full h-56 rounded-xl overflow-hidden border border-white/10 bg-black/50 my-2 group">
-            {/* Oya ge photo එක public folder එකට දාලා /profile.jpg විදිහට path එක වෙනස් කරගන්න puluwan */}
-            <div className="w-full h-full bg-gradient-to-tr from-gray-900 to-gray-800 flex items-center justify-center text-gray-500">
-              <span className="text-xs font-mono">[ Profile Image ]</span>
+          {/* ID Card Image Frame */}
+            <div className="relative w-full h-56 rounded-xl overflow-hidden border border-white/10 bg-black/50 my-2 group">
+                <img
+                    src="https://github.com/PASINDU311.png"
+                    alt="Profile"
+                    className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-300"
+                />
             </div>
-          </div>
 
           {/* ID Card Footer */}
           <div className="w-full text-center space-y-1 pt-1 border-t border-white/10">
-            <p className="text-xs font-bold tracking-widest text-white uppercase">M. RIFQI</p>
+            <p className="text-xs font-bold tracking-widest text-white uppercase">PASINDU GIMHAN</p>
             <p className="text-[10px] text-gray-400 font-mono">ID: 2026-DEV-09</p>
           </div>
         </motion.div>
