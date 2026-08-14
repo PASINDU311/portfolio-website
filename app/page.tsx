@@ -4,6 +4,7 @@ import { useState } from "react";
 import Navbar from "@/components/Navbar";
 import Hero from "@/components/Hero";
 import About from "@/components/About";
+import Portfolio from "@/components/Portfolio";
 
 export default function Home() {
   const [activeSection, setActiveSection] = useState("home");
@@ -19,6 +20,7 @@ export default function Home() {
       {/* Active Section Rendering */}
       {activeSection === "home" && <Hero />}
       {activeSection === "about" && <About setActiveSection={setActiveSection} />}
+      {activeSection === "portfolio" && <Portfolio />}
     </main>
   );
 }
