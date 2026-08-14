@@ -3,6 +3,7 @@
 import { useState } from "react";
 import Navbar from "@/components/Navbar";
 import Hero from "@/components/Hero";
+import About from "@/components/About";
 
 export default function Home() {
   const [activeSection, setActiveSection] = useState("home");
@@ -12,11 +13,12 @@ export default function Home() {
       {/* Background Radial Glow */}
       <div className="absolute inset-0 bg-radial from-transparent via-[#080808]/60 to-[#080808] pointer-events-none" />
 
-      {/* Header / Navbar */}
+      {/* Navigation Bar */}
       <Navbar activeSection={activeSection} setActiveSection={setActiveSection} />
 
-      {/* Page Sections based on active tab */}
+      {/* Active Section Rendering */}
       {activeSection === "home" && <Hero />}
+      {activeSection === "about" && <About setActiveSection={setActiveSection} />}
     </main>
   );
 }
