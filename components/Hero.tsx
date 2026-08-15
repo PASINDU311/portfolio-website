@@ -4,7 +4,7 @@ import React, { useState, useEffect, useRef } from "react";
 import { motion, useMotionValue, useSpring, useTransform, AnimatePresence } from "framer-motion";
 
 /* ------------------------------------------------------------------ */
-/*  Scramble/decrypt text — resolves from noise into the real string   */
+/*  Scramble/decrypt text — resolves from noise into the real string    */
 /* ------------------------------------------------------------------ */
 function ScrambleText({ text }: { text: string }) {
   const [display, setDisplay] = useState(text);
@@ -49,7 +49,7 @@ function RevealLine({ text, delay = 0 }: { text: string; delay?: number }) {
           transition={{
             duration: 0.6,
             delay: delay + i * 0.035,
-            ease: [0.16, 1, 0.3, 1],
+            ease: [0.16, 1, 0.3, 1] as const,
           }}
         >
           {ch === " " ? "\u00A0" : ch}
@@ -127,7 +127,7 @@ export default function Hero() {
   };
   const tagVariant = {
     hidden: { opacity: 0, y: 8, scale: 0.85 },
-    show: { opacity: 1, y: 0, scale: 1, transition: { duration: 0.35, ease: [0.16, 1, 0.3, 1] } },
+    show: { opacity: 1, y: 0, scale: 1, transition: { duration: 0.35, ease: [0.16, 1, 0.3, 1] as const } },
   };
 
   return (
