@@ -2,7 +2,7 @@
 
 import React, { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
-import { ArrowUpRight } from "lucide-react"; // 👈 Removed Github from here
+import { ArrowUpRight } from "lucide-react";
 
 export default function Portfolio() {
   const [activeTab, setActiveTab] = useState<"projects" | "tech">("projects");
@@ -170,9 +170,8 @@ export default function Portfolio() {
                   whileHover={{ y: -6 }}
                   transition={{ type: "spring", stiffness: 260, damping: 20 }}
                   className="group glass-card rounded-2xl p-5 border border-white/10 hover:border-emerald-400/30 transition-colors flex flex-col justify-between space-y-4"
-                  style={{ boxShadow: "0 0 0 rgba(0,0,0,0)" }}
                 >
-                  {/* Project Image Preview with hover scan sweep */}
+                  {/* Project Image Preview */}
                   <div className="h-48 rounded-xl bg-neutral-900 border border-white/10 overflow-hidden relative">
                     <img
                       src={proj.image}
@@ -185,16 +184,6 @@ export default function Portfolio() {
                     <div className="absolute inset-0 bg-neutral-900/80 flex items-center justify-center text-gray-500 font-mono text-xs -z-10">
                       [ Project Preview Image ]
                     </div>
-                    <motion.div
-                      className="absolute left-0 right-0 h-10 -mt-5 opacity-0 group-hover:opacity-100"
-                      style={{
-                        background:
-                          "linear-gradient(to bottom, transparent, rgba(52,211,153,0.35), transparent)",
-                      }}
-                      initial={{ top: "-10%" }}
-                      whileHover={{ top: "110%" }}
-                      transition={{ duration: 0.9, ease: "easeInOut" }}
-                    />
                   </div>
 
                   {/* Content */}
@@ -226,7 +215,6 @@ export default function Portfolio() {
                         rel="noopener noreferrer"
                         className="inline-flex items-center gap-1.5 text-xs text-gray-400 hover:text-white transition-colors"
                       >
-                        {/* 👈 Inline GitHub SVG */}
                         <svg className="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24">
                           <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z" />
                         </svg>

@@ -54,8 +54,8 @@ export default function Navbar({ activeSection, setActiveSection }: NavbarProps)
       className="fixed top-0 left-0 right-0 z-50 flex justify-center p-4"
     >
       <motion.nav
+        layout
         animate={{
-          maxWidth: scrolled ? 720 : 896,
           paddingTop: scrolled ? 8 : 12,
           paddingBottom: scrolled ? 8 : 12,
           backgroundColor: scrolled ? "rgba(0,0,0,0.65)" : "rgba(0,0,0,0.4)",
@@ -64,7 +64,9 @@ export default function Navbar({ activeSection, setActiveSection }: NavbarProps)
             : "0 0 0 rgba(0,0,0,0)",
         }}
         transition={{ duration: 0.4, ease: [0.16, 1, 0.3, 1] }}
-        className="glass-card flex items-center justify-between w-full px-6 rounded-full border border-white/10 backdrop-blur-md"
+        className={`glass-card flex items-center justify-between w-full px-6 rounded-full border border-white/10 backdrop-blur-md transition-all duration-300 ${
+          scrolled ? "max-w-[720px]" : "max-w-[896px]"
+        }`}
       >
         {/* Logo — terminal-style with blinking cursor + status dot */}
         <div className="flex items-center gap-2 text-sm font-bold tracking-wider text-white font-mono">
