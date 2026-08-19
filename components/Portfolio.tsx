@@ -45,7 +45,7 @@ export default function Portfolio() {
       description:
         "Developed an annex viewing and booking system that allows users to explore annex details, browse image galleries, view amenities and reviews, check locations on an interactive map, and search or filter available annexes by price and room type.",
       tags: ["React.js", "JavaScript", "Express.js", "MongoDB"],
-      image: "/projects/project4.JPG",
+      image: "/projects/project4.jpg",
       githubUrl: "https://github.com/Akila-Perera/annex-rental-system",
       demoUrl: "",
     },
