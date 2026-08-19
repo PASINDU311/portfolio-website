@@ -66,7 +66,7 @@ export default function Portfolio() {
       description:
         "A full-stack Learning Management System built with React, TypeScript, Go, and MySQL, featuring role-based access for Students, Instructors, and Administrators. Includes course management, enrollments, lessons, progress tracking, quizzes, assignments, reviews, certificates, and analytics.",
       tags: ["React Native", "TypeScript", "Expo"],
-      image: "/projects/project6.JPG",
+      image: "/projects/project6.jpg",
       githubUrl: "https://github.com/PASINDU311/lms-project",
       demoUrl: "",
     },
